@@ -1,45 +1,40 @@
-<h1 align="center">Timur Bezhenar</h1>
-<p align="center">Backend engineer, Java/Kotlin, distributed systems</p>
-
-## About
-
-Software Development Engineer at T-Bank since June 2025, in Moscow. I work on Java backends and distributed systems: performance engineering, SRE practices, and data pipelines for ML recommendations. I also work on an internal startup that generates documentation from git diffs, using n8n, RAG, and a local LLM.
-
-Previously a Software Development Engineer at Digital League, from May 2024 to June 2025.
-
-B.Sc. student in Information Systems and Technologies at RTU MIREA, 2023 to 2027.
-
-## Stack
-
 <p align="center">
-  <img alt="Java, Kotlin, Spring, Go, Python, TypeScript, PostgreSQL, Kafka, Docker, Kubernetes, Grafana, Prometheus" src="https://skillicons.dev/icons?i=java,kotlin,spring,go,py,ts,postgres,kafka,docker,kubernetes,grafana,prometheus&amp;perline=6" />
+  <img alt="Timur Bezhenar" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1d4ed8,50:6d28d9,100:0e7490&amp;height=190&amp;section=header&amp;text=Timur%20Bezhenar&amp;fontSize=46&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn" />
 </p>
-
-## Featured projects
-
-- [**hexagon**](https://github.com/t1menar/hexagon): TypeScript CLI for running coding agents in parallel, with spec-driven development.
-- [**manufacture-core**](https://github.com/t1menar/manufacture-core): Domain-agnostic pipeline core in Go, with a built-in admin panel.
-- [**manufacture-sdk-python**](https://github.com/t1menar/manufacture-sdk-python): Python SDK for Manufacture pipeline modules.
-- [**manufacture-examples**](https://github.com/t1menar/manufacture-examples): Example Manufacture pipelines and modules, including Hello World.
-- [**itim-manufacture-modules**](https://github.com/t1menar/itim-manufacture-modules): Video pipeline modules for the iTim channel, from idea and script to a rendered video, Telegram review, and Instagram Reels.
-
-## GitHub
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=t1menar&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true&amp;disable_animations=true" />
-    <img alt="GitHub stats for t1menar" src="https://github-readme-stats.vercel.app/api?username=t1menar&amp;show_icons=true&amp;theme=default&amp;hide_border=true&amp;disable_animations=true" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=t1menar&amp;layout=compact&amp;langs_count=5&amp;theme=github_dark&amp;hide_border=true&amp;disable_animations=true" />
-    <img alt="Top languages for t1menar" src="https://github-readme-stats.vercel.app/api/top-langs/?username=t1menar&amp;layout=compact&amp;langs_count=5&amp;theme=default&amp;hide_border=true&amp;disable_animations=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=40&amp;lines=Backend+engineer;Java+and+Kotlin+with+Spring;Distributed+systems;Performance+engineering+and+SRE;Data+pipelines+for+ML" />
+    <img alt="Backend engineer. Java and Kotlin with Spring. Distributed systems." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1200&amp;color=2F6FEB&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=40&amp;lines=Backend+engineer;Java+and+Kotlin+with+Spring;Distributed+systems;Performance+engineering+and+SRE;Data+pipelines+for+ML" />
   </picture>
 </p>
 
-## Contact
+<h2 align="center">About</h2>
+
+<p align="center">
+  Software Development Engineer at T-Bank, Moscow.<br />
+  I build Java backends and distributed systems, with a focus on performance, reliability and data pipelines for ML recommendations.<br />
+  Before that I worked at Digital League.<br />
+  Studying Information Systems and Technologies at RTU MIREA.
+</p>
+
+<h2 align="center">Stack</h2>
+
+<p align="center">
+  <img alt="Java, Kotlin, Spring" src="https://skillicons.dev/icons?i=java,kotlin,spring&amp;perline=3" />
+</p>
+<p align="center">
+  <img alt="Go, Python, TypeScript, PostgreSQL, Kafka, Docker, Kubernetes, Grafana, Prometheus" src="https://skillicons.dev/icons?i=go,py,ts,postgres,kafka,docker,kubernetes,grafana,prometheus&amp;perline=9" />
+</p>
+
+<h2 align="center">Contact</h2>
 
 <p align="center">
   <a href="https://t.me/timenar">
-    <img alt="Telegram: @timenar" src="https://img.shields.io/badge/Telegram-%40timenar-26A5E4?style=flat&amp;logo=telegram&amp;logoColor=white" />
+    <img alt="Telegram: @timenar" src="https://img.shields.io/badge/Telegram-%40timenar-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" />
   </a>
+</p>
+
+<p align="center">
+  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1d4ed8,50:6d28d9,100:0e7490&amp;height=100&amp;section=footer" />
 </p>
