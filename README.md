@@ -1,40 +1,40 @@
 <p align="center">
-  <img alt="Timur Bezhenar" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1d4ed8,50:6d28d9,100:0e7490&amp;height=190&amp;section=header&amp;text=Timur%20Bezhenar&amp;fontSize=46&amp;fontColor=ffffff&amp;fontAlignY=38&amp;animation=fadeIn" />
+  <img alt="Timur Bezhenar. Backend Engineer · Java / Kotlin · Distributed Systems. Moscow." src="assets/banner.svg" width="900" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1200&amp;color=58A6FF&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=40&amp;lines=Backend+engineer;Java+and+Kotlin+with+Spring;Distributed+systems;Performance+engineering+and+SRE;Data+pipelines+for+ML" />
-    <img alt="Backend engineer. Java and Kotlin with Spring. Distributed systems." src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=22&amp;duration=3000&amp;pause=1200&amp;color=2F6FEB&amp;center=true&amp;vCenter=true&amp;width=640&amp;height=40&amp;lines=Backend+engineer;Java+and+Kotlin+with+Spring;Distributed+systems;Performance+engineering+and+SRE;Data+pipelines+for+ML" />
-  </picture>
+## About
+
+Software Development Engineer at T-Bank in Moscow. I work on Java backends and distributed systems: performance engineering, SRE practices and data pipelines for ML recommendations. I also work on an internal project that generates documentation from git diffs, built on n8n, RAG and a local LLM.
+
+## Experience
+
+- **T-Bank**, Software Development Engineer. Jun 2025 to present.
+- **Digital League**, Software Development Engineer. May 2024 to Jun 2025.
+
+## Education
+
+- **RTU MIREA**, B.Sc. Information Systems and Technologies. 2023 to 2027.
+
+## Stack
+
+<p>
+  <img alt="Java" src="https://img.shields.io/badge/Java-1e293b?style=flat-square&amp;logo=openjdk&amp;logoColor=94a3b8" />
+  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-1e293b?style=flat-square&amp;logo=kotlin&amp;logoColor=94a3b8" />
+  <img alt="Spring" src="https://img.shields.io/badge/Spring-1e293b?style=flat-square&amp;logo=spring&amp;logoColor=94a3b8" />
+  <img alt="Go" src="https://img.shields.io/badge/Go-1e293b?style=flat-square&amp;logo=go&amp;logoColor=94a3b8" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-1e293b?style=flat-square&amp;logo=python&amp;logoColor=94a3b8" />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1e293b?style=flat-square&amp;logo=typescript&amp;logoColor=94a3b8" />
+  <br />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-1e293b?style=flat-square&amp;logo=postgresql&amp;logoColor=94a3b8" />
+  <img alt="Kafka" src="https://img.shields.io/badge/Kafka-1e293b?style=flat-square&amp;logo=apachekafka&amp;logoColor=94a3b8" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-1e293b?style=flat-square&amp;logo=docker&amp;logoColor=94a3b8" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-1e293b?style=flat-square&amp;logo=kubernetes&amp;logoColor=94a3b8" />
+  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-1e293b?style=flat-square&amp;logo=grafana&amp;logoColor=94a3b8" />
+  <img alt="Prometheus" src="https://img.shields.io/badge/Prometheus-1e293b?style=flat-square&amp;logo=prometheus&amp;logoColor=94a3b8" />
 </p>
 
-<h2 align="center">About</h2>
+## Contact
 
-<p align="center">
-  Software Development Engineer at T-Bank, Moscow.<br />
-  I build Java backends and distributed systems, with a focus on performance, reliability and data pipelines for ML recommendations.<br />
-  Before that I worked at Digital League.<br />
-  Studying Information Systems and Technologies at RTU MIREA.
-</p>
-
-<h2 align="center">Stack</h2>
-
-<p align="center">
-  <img alt="Java, Kotlin, Spring" src="https://skillicons.dev/icons?i=java,kotlin,spring&amp;perline=3" />
-</p>
-<p align="center">
-  <img alt="Go, Python, TypeScript, PostgreSQL, Kafka, Docker, Kubernetes, Grafana, Prometheus" src="https://skillicons.dev/icons?i=go,py,ts,postgres,kafka,docker,kubernetes,grafana,prometheus&amp;perline=9" />
-</p>
-
-<h2 align="center">Contact</h2>
-
-<p align="center">
-  <a href="https://t.me/timenar">
-    <img alt="Telegram: @timenar" src="https://img.shields.io/badge/Telegram-%40timenar-26A5E4?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" />
-  </a>
-</p>
-
-<p align="center">
-  <img alt="" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1d4ed8,50:6d28d9,100:0e7490&amp;height=100&amp;section=footer" />
-</p>
+<a href="https://t.me/timenar">
+  <img alt="Telegram: @timenar" src="https://img.shields.io/badge/Telegram-%40timenar-1e293b?style=flat-square&amp;logo=telegram&amp;logoColor=94a3b8&amp;labelColor=0f172a" />
+</a>
